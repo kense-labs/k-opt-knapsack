@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_knapsack_core;
 
 import std;
 

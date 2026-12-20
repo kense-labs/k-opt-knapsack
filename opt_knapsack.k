@@ -1,7 +1,7 @@
 namespace opt_knapsack;
 
 import std;
-import .internal.core;
+import .internal.opt_knapsack_core;
 
 struct KnapsackResult {
     ok:          bool = false,
