@@ -13,5 +13,12 @@ fn main() {
 
     let r32 = opt_knapsack::choose_items(w[..], v[..], 32);
     assert(r32.ok && r32.best_value == 18 && r32.used_weight == 14);
+
+    let neg_w = [-1];
+    let v1 = [5];
+    let b2 = opt_knapsack::choose_items(neg_w[..], v1[..], 5);
+    assert(!b2.ok && b2.rc == 2);
+    assert(opt_knapsack::knapsack_diagnostic(0) == "ok");
+    assert(opt_knapsack::knapsack_diagnostic(2) == "negative weight or value");
     print("E2E OK");
 }
